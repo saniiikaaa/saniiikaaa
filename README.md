@@ -2,8 +2,6 @@
 
 ![Hi I’m Sanika](https://github.com/saniiikaaa/saniiikaaa/assets/136309640/f7be0123-9564-4ba1-ade7-667e49c29791)
 
-# Hey, I’m Sanika! 👋
-
 ### Software Engineer | Java • Python • AI/ML
 
 I’m a software engineer who likes building things, figuring out how they work, and learning something new with every project. Lately, I’ve been exploring **AI, machine learning, backend systems and agentic applications**.
