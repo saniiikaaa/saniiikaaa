@@ -19,11 +19,9 @@ I build practical software at the intersection of **backend engineering, machine
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=saniiikaaa&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Sanika GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saniiikaaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=saniiikaaa&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
-> These cards are generated from GitHub activity and public repository metadata. Language percentages reflect detected code, not proficiency.
 
 ## 🧭 What I work with
 
